@@ -38,7 +38,7 @@ Certifique-se de ter o [Node.js](https://nodejs.org/) instalado em sua máquina.
 
 1. Clone este repositório:
 ```bash
-git clone [https://github.com/joao-vittorr/dados-atletas.git](https://github.com/joao-vittorr/dados-atletas.git)
+git clone https://github.com/joao-vittorr/dados-atletas.git
 ```
 
 2. Acesse a pasta do projeto:
