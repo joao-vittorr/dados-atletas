@@ -6,5 +6,59 @@ class Atleta {
         this.altura = altura;
         this.notas = notas;
     }
-    
+    calculaCategoria() {
+        if (this.idade >= 9 && this.idade <= 11) return "Infantil";
+        if (this.idade >= 12 && this.idade <= 13) return "Juvenil";
+        if (this.idade >= 14 && this.idade <= 15) return "Intermediário";
+        if (this.idade >= 16 && this.idade <= 30) return "Adulto";
+        return "Sem categoria";
+    }
+
+    calculaIMC() {
+        return this.peso / (this.altura * this.altura);
+    }
+
+    calculaMediaValida() {
+        // Cria uma cópia das notas para não alterar a ordem original do atributo
+        // Ordena em ordem crescente
+        let notasOrdenadas = [...this.notas].sort((a, b) => a - b);
+
+        // Remove a menor (índice 0) e a maior (último índice), pegando o meio (slice 1 a 4)
+        let notasComputadas = notasOrdenadas.slice(1, 4);
+
+        // Soma as notas
+        let soma = notasComputadas.reduce((total, atual) => total + atual, 0);
+
+        // Calcula a média
+        return soma / notasComputadas.length;
+    }
+
+    obtemNomeAtleta() {
+        return this.nome;
+    }
+
+    obtemIdadeAtleta() {
+        return this.idade;
+    }
+
+    obtemPesoAtleta() {
+        return this.peso;
+    }
+
+    obtemNotasAtleta() {
+        return this.notas;
+    }
+
+    obtemCategoria() {
+        return this.calculaCategoria();
+    }
+
+    obtemIMC() {
+        return this.calculaIMC();
+    }
+
+    obtemMediaValida() {
+        return this.calculaMediaValida();
+    }
+
 }
